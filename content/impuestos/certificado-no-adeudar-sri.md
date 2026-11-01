@@ -2,7 +2,7 @@
 title: "Cómo obtener el certificado de no adeudar al fisco"
 description: "Descarga tu certificado de cumplimiento tributario del SRI."
 date: 2026-05-26T16:07:54-05:00
-lastmod: 2026-05-26T16:07:54-05:00
+lastmod: 2026-11-01T03:39:39-05:00
 categories: ["Impuestos"]
 ---
 
