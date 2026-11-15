@@ -2,7 +2,7 @@
 title: "Cómo obtener el certificado de antecedentes penales"
 description: "Saca tu récord policial o certificado de antecedentes gratuitamente en línea."
 date: 2026-07-07T18:30:58-05:00
-lastmod: 2026-10-15T00:27:14-05:00
+lastmod: 2026-11-15T03:07:21-05:00
 categories: ["Identificacion"]
 ---
 
