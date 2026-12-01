@@ -2,7 +2,7 @@
 title: "Cómo hacer el trámite de nacionalización vehicular"
 description: "Conoce los lineamientos generales sobre la importación de vehículos al Ecuador."
 date: 2026-05-19T10:14:58-05:00
-lastmod: 2026-10-15T01:32:14-05:00
+lastmod: 2026-12-01T11:30:11-05:00
 categories: ["Vehiculos"]
 ---
 

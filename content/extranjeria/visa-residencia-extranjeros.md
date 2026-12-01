@@ -2,7 +2,7 @@
 title: "Requisitos para la visa de residencia en Ecuador"
 description: "Conoce los tipos de visas, requisitos y proceso para residir legalmente en el país."
 date: 2026-07-24T18:58:19-05:00
-lastmod: 2026-07-24T18:58:19-05:00
+lastmod: 2026-12-01T13:13:11-05:00
 categories: ["Extranjeria"]
 ---
 

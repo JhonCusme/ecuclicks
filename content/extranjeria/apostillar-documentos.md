@@ -2,7 +2,7 @@
 title: "Cómo apostillar documentos en Ecuador (Cancillería)"
 description: "Legaliza tus documentos ecuatorianos para que tengan validez en el exterior."
 date: 2026-01-02T12:06:09-05:00
-lastmod: 2026-10-15T01:45:14-05:00
+lastmod: 2026-12-01T13:22:11-05:00
 categories: ["Extranjeria"]
 ---
 
